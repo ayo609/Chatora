@@ -1,0 +1,44 @@
+{
+  "name": "Chatora",
+  "short_name": "Chatora",
+  "description": "Chat, voice, video and AI in one place",
+  "start_url": "chat.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03060a",
+  "theme_color": "#03060a",
+  "icons": [
+    {
+      "src": "chatora-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "chatora-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "/chat.html",
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "categories": [
+    "social",
+    "communication"
+  ],
+  "shortcuts": [
+    {
+      "name": "Open chats",
+      "short_name": "Chats",
+      "url": "chat.html",
+      "icons": [
+        {
+          "src": "chatora-logo.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
